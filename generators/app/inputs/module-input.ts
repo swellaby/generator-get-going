@@ -37,7 +37,7 @@ const getDefaultPromptValue = (answers: YeomanGenerator.Answers): string => {
 const prompt: YeomanGenerator.Question = {
     type: PromptType.input,
     name: name,
-    message: 'What do you want to name of your Go module?',
+    message: 'What do you want to name your Go module?',
     validate: validatePromptInput,
     default: getDefaultPromptValue
 };
